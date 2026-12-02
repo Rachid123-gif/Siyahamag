@@ -1,6 +1,18 @@
 {
   "runs": [
     {
+      "date": "2026-12-02T01:53:54.582Z",
+      "feedsChecked": 5,
+      "itemsFetched": 110,
+      "published": [
+        {
+          "slug": "2026-12-01-tourisme-hausse-de-134-des-recettes-de-voyages-a-fin-octobre-a-1318-mmdh",
+          "title": "Tourisme : hausse de 13,4% des recettes de voyages à fin octobre à 131,8 MMDH",
+          "source": "TelQuel"
+        }
+      ]
+    },
+    {
       "date": "2026-11-30T18:54:08.172Z",
       "feedsChecked": 5,
       "itemsFetched": 110,
@@ -741,18 +753,6 @@
       "feedsChecked": 5,
       "itemsFetched": 110,
       "published": []
-    },
-    {
-      "date": "2026-09-02T11:02:59.883Z",
-      "feedsChecked": 5,
-      "itemsFetched": 110,
-      "published": [
-        {
-          "slug": "2026-09-01-tourisme-79-milliards-de-dirhams-de-recettes-voyages-a-fin-juillet",
-          "title": "Tourisme : 79 milliards de dirhams de recettes voyages à fin juillet",
-          "source": "TelQuel"
-        }
-      ]
     }
   ]
 }
