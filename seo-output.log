@@ -1,15 +1,15 @@
 🚀 SiyahaMag Daily SEO Automation
-📅 2026-12-04T14:37:00.065Z
+📅 2026-12-05T15:27:15.551Z
 🤖 AI mode: ON — generating original articles via Gemini (free)
 
 📡 Fetching RSS feeds...
   ✗ Medias24: Status code 403
+  ✗ Hespress Fr: Status code 403
   ✗ Morocco World News: Status code 403
-  ✓ Hespress Fr: 10 items
+  ✗ TelQuel: Status code 403
   ✗ Le360 Fr: Status code 404
-  ✓ TelQuel: 100 items
 
-→ Total items fetched: 110
+→ Total items fetched: 0
 
 📰 Tourism-related new articles: 0
 

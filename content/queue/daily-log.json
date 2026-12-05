@@ -1,6 +1,12 @@
 {
   "runs": [
     {
+      "date": "2026-12-05T15:27:15.886Z",
+      "feedsChecked": 5,
+      "itemsFetched": 0,
+      "published": []
+    },
+    {
       "date": "2026-12-04T14:37:02.531Z",
       "feedsChecked": 5,
       "itemsFetched": 110,
@@ -730,18 +736,6 @@
       "feedsChecked": 5,
       "itemsFetched": 110,
       "published": []
-    },
-    {
-      "date": "2026-09-05T10:23:31.858Z",
-      "feedsChecked": 5,
-      "itemsFetched": 110,
-      "published": [
-        {
-          "slug": "2026-09-04-plus-de-14-millions-de-touristes-accueillis-au-maroc-a-fin-aout-2026",
-          "title": "Plus de 14 millions de touristes accueillis au Maroc à fin août 2026",
-          "source": "TelQuel"
-        }
-      ]
     }
   ]
 }
