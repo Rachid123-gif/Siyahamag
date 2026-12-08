@@ -1,6 +1,18 @@
 {
   "runs": [
     {
+      "date": "2026-12-08T17:59:27.182Z",
+      "feedsChecked": 5,
+      "itemsFetched": 110,
+      "published": [
+        {
+          "slug": "2026-12-08-tourisme-le-maroc-distingue-par-les-professionnels-portugais-a-marrakech",
+          "title": "Tourisme : le Maroc distingué par les professionnels portugais à Marrakech",
+          "source": "Hespress Fr"
+        }
+      ]
+    },
+    {
       "date": "2026-12-07T18:57:33.877Z",
       "feedsChecked": 5,
       "itemsFetched": 110,
@@ -727,12 +739,6 @@
     },
     {
       "date": "2026-09-09T11:05:35.216Z",
-      "feedsChecked": 5,
-      "itemsFetched": 110,
-      "published": []
-    },
-    {
-      "date": "2026-09-08T11:00:39.788Z",
       "feedsChecked": 5,
       "itemsFetched": 110,
       "published": []
