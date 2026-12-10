@@ -1,6 +1,23 @@
 {
   "runs": [
     {
+      "date": "2026-12-10T22:17:41.822Z",
+      "feedsChecked": 5,
+      "itemsFetched": 110,
+      "published": [
+        {
+          "slug": "2026-12-10-tourisme-club-med-chedi-et-rotana-a-essaouira-le-pari-a-2-milliards-de-la-statio",
+          "title": "\n                \n            \nTourisme : Club Med, Chedi et Rotana à Essaouira, le pari à 2 milliards de la station Mogador",
+          "source": "TelQuel"
+        },
+        {
+          "slug": "2026-12-10-tourisme-ce-que-prepare-le-ministere-pour-atteindre-26-millions-de-visiteurs-en-",
+          "title": "Tourisme : ce que prépare le ministère pour atteindre 26 millions de visiteurs en 2030",
+          "source": "TelQuel"
+        }
+      ]
+    },
+    {
       "date": "2026-12-09T20:26:11.585Z",
       "feedsChecked": 5,
       "itemsFetched": 110,
@@ -730,18 +747,6 @@
       "feedsChecked": 5,
       "itemsFetched": 110,
       "published": []
-    },
-    {
-      "date": "2026-09-10T11:02:09.051Z",
-      "feedsChecked": 5,
-      "itemsFetched": 110,
-      "published": [
-        {
-          "slug": "2026-09-09-hotellerie-de-luxe-la-cdg-cree-une-filiale-pour-le-projet-du-ritz-carlton-a-mdiq",
-          "title": "\n                \n            \nHôtellerie de luxe : la CDG crée une filiale pour le projet du Ritz-Carlton à M’diq",
-          "source": "TelQuel"
-        }
-      ]
     }
   ]
 }

@@ -125,13 +125,15 @@
     "2026-11-26-la-smit-annonce-investmor-une-plateforme-pour-les-investisseurs-du-tourisme",
     "2026-11-30-tribune-mondial-2030-le-marketing-dembuscade-langle-mort-du-droit-marocain",
     "2026-12-01-tourisme-hausse-de-134-des-recettes-de-voyages-a-fin-octobre-a-1318-mmdh",
-    "2026-12-08-tourisme-le-maroc-distingue-par-les-professionnels-portugais-a-marrakech"
+    "2026-12-08-tourisme-le-maroc-distingue-par-les-professionnels-portugais-a-marrakech",
+    "2026-12-10-tourisme-club-med-chedi-et-rotana-a-essaouira-le-pari-a-2-milliards-de-la-statio",
+    "2026-12-10-tourisme-ce-que-prepare-le-ministere-pour-atteindre-26-millions-de-visiteurs-en-"
   ],
-  "lastRun": "2026-12-09T20:26:11.580Z",
+  "lastRun": "2026-12-10T22:17:41.821Z",
   "lastRunStats": {
     "feedsChecked": 5,
     "itemsFetched": 110,
-    "candidates": 0,
-    "published": 0
+    "candidates": 2,
+    "published": 2
   }
 }
