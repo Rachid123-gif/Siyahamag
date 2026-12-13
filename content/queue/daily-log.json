@@ -1,6 +1,12 @@
 {
   "runs": [
     {
+      "date": "2026-12-13T21:12:46.628Z",
+      "feedsChecked": 5,
+      "itemsFetched": 110,
+      "published": []
+    },
+    {
       "date": "2026-12-12T21:55:39.417Z",
       "feedsChecked": 5,
       "itemsFetched": 110,
@@ -738,12 +744,6 @@
     },
     {
       "date": "2026-09-14T12:25:41.953Z",
-      "feedsChecked": 5,
-      "itemsFetched": 110,
-      "published": []
-    },
-    {
-      "date": "2026-09-13T11:32:09.773Z",
       "feedsChecked": 5,
       "itemsFetched": 110,
       "published": []
