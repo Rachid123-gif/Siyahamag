@@ -127,13 +127,15 @@
     "2026-12-01-tourisme-hausse-de-134-des-recettes-de-voyages-a-fin-octobre-a-1318-mmdh",
     "2026-12-08-tourisme-le-maroc-distingue-par-les-professionnels-portugais-a-marrakech",
     "2026-12-10-tourisme-club-med-chedi-et-rotana-a-essaouira-le-pari-a-2-milliards-de-la-statio",
-    "2026-12-10-tourisme-ce-que-prepare-le-ministere-pour-atteindre-26-millions-de-visiteurs-en-"
+    "2026-12-10-tourisme-ce-que-prepare-le-ministere-pour-atteindre-26-millions-de-visiteurs-en-",
+    "2026-12-16-mondial-2030-le-maroc-officiellement-qualifie-lafrique-beneficiera-de-neuf-place",
+    "2026-12-16-tourisme-la-smit-vise-plus-de-50-milliards-de-dirhams-dinvestissements-a-lhorizo"
   ],
-  "lastRun": "2026-12-16T02:08:39.630Z",
+  "lastRun": "2026-12-16T16:58:58.380Z",
   "lastRunStats": {
     "feedsChecked": 5,
     "itemsFetched": 110,
-    "candidates": 0,
-    "published": 0
+    "candidates": 2,
+    "published": 2
   }
 }

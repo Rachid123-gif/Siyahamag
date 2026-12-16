@@ -1,19 +1,26 @@
 🚀 SiyahaMag Daily SEO Automation
-📅 2026-12-16T02:08:37.866Z
+📅 2026-12-16T16:58:36.407Z
 🤖 AI mode: ON — generating original articles via Gemini (free)
 
 📡 Fetching RSS feeds...
   ✗ Medias24: Status code 403
-  ✓ Hespress Fr: 10 items
   ✗ Morocco World News: Status code 403
+  ✓ Hespress Fr: 10 items
   ✗ Le360 Fr: Status code 404
   ✓ TelQuel: 100 items
 
 → Total items fetched: 110
 
-📰 Tourism-related new articles: 0
+📰 Tourism-related new articles: 2
+  ✓ Created (ai): 2026-12-16-mondial-2030-le-maroc-officiellement-qualifie-lafrique-beneficiera-de-neuf-place
+  ⚠️  Gemini HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later
+  ✓ Created (thin): 2026-12-16-tourisme-la-smit-vise-plus-de-50-milliards-de-dirhams-dinvestissements-a-lhorizo
 
-✅ Done. Published 0 new articles.
+✅ Done. Published 2 new articles.
+  - Mondial 2030 : le Maroc officiellement qualifié, l’Afrique bénéficiera de neuf places directes
+  - Tourisme : la SMIT vise plus de 50 milliards de dirhams d’investissements à l’horizon 2031
 
-
-✨ Script completed successfully (0 articles)
+✨ Script completed successfully (2 articles)

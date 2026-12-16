@@ -1,6 +1,23 @@
 {
   "runs": [
     {
+      "date": "2026-12-16T16:58:58.381Z",
+      "feedsChecked": 5,
+      "itemsFetched": 110,
+      "published": [
+        {
+          "slug": "2026-12-16-mondial-2030-le-maroc-officiellement-qualifie-lafrique-beneficiera-de-neuf-place",
+          "title": "Mondial 2030 : le Maroc officiellement qualifié, l’Afrique bénéficiera de neuf places directes",
+          "source": "Hespress Fr"
+        },
+        {
+          "slug": "2026-12-16-tourisme-la-smit-vise-plus-de-50-milliards-de-dirhams-dinvestissements-a-lhorizo",
+          "title": "Tourisme : la SMIT vise plus de 50 milliards de dirhams d’investissements à l’horizon 2031",
+          "source": "TelQuel"
+        }
+      ]
+    },
+    {
       "date": "2026-12-16T02:08:39.631Z",
       "feedsChecked": 5,
       "itemsFetched": 110,
@@ -729,18 +746,6 @@
       "feedsChecked": 5,
       "itemsFetched": 110,
       "published": []
-    },
-    {
-      "date": "2026-09-16T11:16:39.669Z",
-      "feedsChecked": 5,
-      "itemsFetched": 110,
-      "published": [
-        {
-          "slug": "2026-09-16-finale-du-mondial-2030-au-maroc-javier-tebas-brandit-la-menace-dun-retrait-espag",
-          "title": "Finale du Mondial 2030 au Maroc : Javier Tebas brandit la menace d’un retrait espagnol",
-          "source": "Hespress Fr"
-        }
-      ]
     }
   ]
 }
