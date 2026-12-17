@@ -1,6 +1,18 @@
 {
   "runs": [
     {
+      "date": "2026-12-17T12:45:40.306Z",
+      "feedsChecked": 5,
+      "itemsFetched": 110,
+      "published": [
+        {
+          "slug": "2026-12-17-mondial-2030-la-fifa-confirme-la-qualification-automatique-du-maroc-et-des-cinq-",
+          "title": "Mondial 2030 : la FIFA confirme la qualification automatique du Maroc et des cinq autres pays hôtes",
+          "source": "TelQuel"
+        }
+      ]
+    },
+    {
       "date": "2026-12-16T16:58:58.381Z",
       "feedsChecked": 5,
       "itemsFetched": 110,
@@ -737,12 +749,6 @@
     },
     {
       "date": "2026-09-18T10:58:21.902Z",
-      "feedsChecked": 5,
-      "itemsFetched": 110,
-      "published": []
-    },
-    {
-      "date": "2026-09-17T11:24:54.924Z",
       "feedsChecked": 5,
       "itemsFetched": 110,
       "published": []
