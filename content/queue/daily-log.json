@@ -1,6 +1,28 @@
 {
   "runs": [
     {
+      "date": "2026-12-18T12:23:34.269Z",
+      "feedsChecked": 5,
+      "itemsFetched": 110,
+      "published": [
+        {
+          "slug": "2026-12-18-lonmt-place-les-experiences-touristiques-au-cur-de-sa-strategie-2027",
+          "title": "L’ONMT place les expériences touristiques au cœur de sa stratégie 2027",
+          "source": "Hespress Fr"
+        },
+        {
+          "slug": "2026-12-18-tourisme-218-millions-darrivees-en-2027-letape-que-se-fixe-lonmt-avant-2030",
+          "title": "Tourisme : 21,8 millions d'arrivées en 2027, l'étape que se fixe l'ONMT avant 2030",
+          "source": "TelQuel"
+        },
+        {
+          "slug": "2026-12-17-mondial-2030-le-gouvernement-approuve-lexoneration-pour-la-fifa-de-certaines-red",
+          "title": "Mondial 2030 : le gouvernement approuve l’exonération pour la FIFA de certaines redevances douanières jusqu’en 2032",
+          "source": "TelQuel"
+        }
+      ]
+    },
+    {
       "date": "2026-12-17T12:45:40.306Z",
       "feedsChecked": 5,
       "itemsFetched": 110,
@@ -746,12 +768,6 @@
           "source": "Hespress Fr"
         }
       ]
-    },
-    {
-      "date": "2026-09-18T10:58:21.902Z",
-      "feedsChecked": 5,
-      "itemsFetched": 110,
-      "published": []
     }
   ]
 }
