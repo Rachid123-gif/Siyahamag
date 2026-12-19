@@ -1,6 +1,18 @@
 {
   "runs": [
     {
+      "date": "2026-12-19T11:47:10.859Z",
+      "feedsChecked": 5,
+      "itemsFetched": 110,
+      "published": [
+        {
+          "slug": "2026-12-18-mondial-2030-lurgence-des-chantiers-ne-justifie-aucun-abus-previent-lekjaa",
+          "title": "Mondial 2030 : l'urgence des chantiers ne justifie aucun abus, prévient Lekjaa",
+          "source": "TelQuel"
+        }
+      ]
+    },
+    {
       "date": "2026-12-18T12:23:34.269Z",
       "feedsChecked": 5,
       "itemsFetched": 110,
@@ -756,18 +768,6 @@
       "feedsChecked": 5,
       "itemsFetched": 110,
       "published": []
-    },
-    {
-      "date": "2026-09-19T10:42:35.995Z",
-      "feedsChecked": 5,
-      "itemsFetched": 110,
-      "published": [
-        {
-          "slug": "2026-09-19-marrakech-hausse-de-10-des-nuitees-dans-les-ehtc-a-fin-juillet-2026",
-          "title": "Marrakech : Hausse de 10% des nuitées dans les EHTC à fin juillet 2026",
-          "source": "Hespress Fr"
-        }
-      ]
     }
   ]
 }
