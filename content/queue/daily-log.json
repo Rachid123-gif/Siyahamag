@@ -1,6 +1,18 @@
 {
   "runs": [
     {
+      "date": "2026-12-21T14:47:35.110Z",
+      "feedsChecked": 5,
+      "itemsFetched": 110,
+      "published": [
+        {
+          "slug": "2026-12-21-tourisme-plus-de-391-millions-de-nuitees-a-fin-octobre-2026-en-hausse-de-7",
+          "title": "Tourisme : plus de 39,1 millions de nuitées à fin octobre 2026, en hausse de 7%",
+          "source": "TelQuel"
+        }
+      ]
+    },
+    {
       "date": "2026-12-20T11:54:15.991Z",
       "feedsChecked": 5,
       "itemsFetched": 110,
@@ -762,12 +774,6 @@
           "source": "TelQuel"
         }
       ]
-    },
-    {
-      "date": "2026-09-21T12:32:24.304Z",
-      "feedsChecked": 5,
-      "itemsFetched": 110,
-      "published": []
     }
   ]
 }
