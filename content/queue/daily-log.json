@@ -1,6 +1,18 @@
 {
   "runs": [
     {
+      "date": "2026-12-22T13:48:06.830Z",
+      "feedsChecked": 5,
+      "itemsFetched": 110,
+      "published": [
+        {
+          "slug": "2026-12-18-le-kenzi-menara-palace-investit-dans-le-developpement-de-ses-talents-pour-renfor",
+          "title": "Le Kenzi Menara Palace investit dans le développement de ses talents pour renforcer l’excellence hôtelière",
+          "source": "TelQuel"
+        }
+      ]
+    },
+    {
       "date": "2026-12-21T14:47:35.110Z",
       "feedsChecked": 5,
       "itemsFetched": 110,
@@ -759,18 +771,6 @@
         {
           "slug": "2026-09-22-hotellerie-les-murs-avant-les-clients",
           "title": "\n                \n            \nHôtellerie : les murs avant les clients ?",
-          "source": "TelQuel"
-        }
-      ]
-    },
-    {
-      "date": "2026-09-22T11:20:58.111Z",
-      "feedsChecked": 5,
-      "itemsFetched": 110,
-      "published": [
-        {
-          "slug": "2026-09-21-tribune-tourisme-marocain-apres-la-course-aux-chiffres-la-bataille-de-la-valeur",
-          "title": "[Tribune] Tourisme marocain : après la course aux chiffres, la bataille de la valeur",
           "source": "TelQuel"
         }
       ]
