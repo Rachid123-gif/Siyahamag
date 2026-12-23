@@ -1,6 +1,12 @@
 {
   "runs": [
     {
+      "date": "2026-12-23T13:29:55.047Z",
+      "feedsChecked": 5,
+      "itemsFetched": 110,
+      "published": []
+    },
+    {
       "date": "2026-12-22T13:48:06.830Z",
       "feedsChecked": 5,
       "itemsFetched": 110,
@@ -762,18 +768,6 @@
       "feedsChecked": 5,
       "itemsFetched": 110,
       "published": []
-    },
-    {
-      "date": "2026-09-23T11:15:54.967Z",
-      "feedsChecked": 5,
-      "itemsFetched": 110,
-      "published": [
-        {
-          "slug": "2026-09-22-hotellerie-les-murs-avant-les-clients",
-          "title": "\n                \n            \nHôtellerie : les murs avant les clients ?",
-          "source": "TelQuel"
-        }
-      ]
     }
   ]
 }
