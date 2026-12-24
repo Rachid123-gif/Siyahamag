@@ -1,6 +1,18 @@
 {
   "runs": [
     {
+      "date": "2026-12-24T13:37:26.975Z",
+      "feedsChecked": 5,
+      "itemsFetched": 110,
+      "published": [
+        {
+          "slug": "2026-12-24-tourisme-le-maroc-se-met-au-mandarin",
+          "title": "\n                \n            \nTourisme : le Maroc se met au mandarin",
+          "source": "TelQuel"
+        }
+      ]
+    },
+    {
       "date": "2026-12-23T13:29:55.047Z",
       "feedsChecked": 5,
       "itemsFetched": 110,
@@ -759,12 +771,6 @@
     },
     {
       "date": "2026-09-25T11:35:56.941Z",
-      "feedsChecked": 5,
-      "itemsFetched": 110,
-      "published": []
-    },
-    {
-      "date": "2026-09-24T11:29:45.931Z",
       "feedsChecked": 5,
       "itemsFetched": 110,
       "published": []
