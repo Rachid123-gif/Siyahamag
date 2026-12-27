@@ -1,6 +1,12 @@
 {
   "runs": [
     {
+      "date": "2026-12-27T12:57:33.173Z",
+      "feedsChecked": 5,
+      "itemsFetched": 110,
+      "published": []
+    },
+    {
       "date": "2026-12-26T12:46:19.226Z",
       "feedsChecked": 5,
       "itemsFetched": 110,
@@ -762,18 +768,6 @@
       "feedsChecked": 5,
       "itemsFetched": 110,
       "published": []
-    },
-    {
-      "date": "2026-09-27T11:49:05.098Z",
-      "feedsChecked": 5,
-      "itemsFetched": 110,
-      "published": [
-        {
-          "slug": "2026-09-27-ont-hausse-de-7-des-nuitees-dans-les-ehtc-de-fes-a-fin-juillet",
-          "title": "ONT : hausse de 7% des nuitées dans les EHTC de Fès à fin juillet",
-          "source": "Hespress Fr"
-        }
-      ]
     }
   ]
 }
