@@ -1,6 +1,12 @@
 {
   "runs": [
     {
+      "date": "2026-12-29T14:50:24.908Z",
+      "feedsChecked": 5,
+      "itemsFetched": 110,
+      "published": []
+    },
+    {
       "date": "2026-12-28T16:04:17.718Z",
       "feedsChecked": 5,
       "itemsFetched": 10,
@@ -762,12 +768,6 @@
           "source": "TelQuel"
         }
       ]
-    },
-    {
-      "date": "2026-09-29T12:33:17.921Z",
-      "feedsChecked": 5,
-      "itemsFetched": 110,
-      "published": []
     }
   ]
 }
