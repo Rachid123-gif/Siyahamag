@@ -1,6 +1,12 @@
 {
   "runs": [
     {
+      "date": "2026-12-31T14:13:04.874Z",
+      "feedsChecked": 5,
+      "itemsFetched": 110,
+      "published": []
+    },
+    {
       "date": "2026-12-30T13:57:56.426Z",
       "feedsChecked": 5,
       "itemsFetched": 110,
@@ -745,18 +751,6 @@
       "feedsChecked": 5,
       "itemsFetched": 110,
       "published": []
-    },
-    {
-      "date": "2026-10-01T12:54:30.630Z",
-      "feedsChecked": 5,
-      "itemsFetched": 110,
-      "published": [
-        {
-          "slug": "2026-10-01-recettes-touristiques-hausse-de-pres-de-10-a-fin-aout",
-          "title": "Recettes touristiques : hausse de près de 10% à fin août",
-          "source": "TelQuel"
-        }
-      ]
     }
   ]
 }
