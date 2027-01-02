@@ -1,6 +1,12 @@
 {
   "runs": [
     {
+      "date": "2027-01-02T13:23:53.526Z",
+      "feedsChecked": 5,
+      "itemsFetched": 110,
+      "published": []
+    },
+    {
       "date": "2027-01-01T14:47:39.949Z",
       "feedsChecked": 5,
       "itemsFetched": 110,
@@ -745,12 +751,6 @@
           "source": "Hespress Fr"
         }
       ]
-    },
-    {
-      "date": "2026-10-03T11:27:24.514Z",
-      "feedsChecked": 5,
-      "itemsFetched": 110,
-      "published": []
     }
   ]
 }
